@@ -29,6 +29,6 @@ Every push to `main` deploys to production from CI (`.github/workflows/ci.yml`).
 
 ## Routes
 
-- `/`: bio, from `src/modules/home/bio.mdx`
+- `/`: bio, from `src/modules/home/bio.mdx`. Ships no JavaScript: `scripts/strip-js.mjs` removes it after the build, so nothing on this page can be interactive
 - `/count-days`: select days on a year calendar and count them
 - `/location`: calendar embed; calendar importers get an ICS feed (`functions/location.ts`, a Pages Function)
