@@ -15,7 +15,8 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Akagi.co",
     description,
-    url: "https://akagi.co",
+    // Relative to each page's own path, resolved against `metadataBase`.
+    url: "./",
     siteName: "Akagi.co",
     locale: "en_US",
     type: "website",
@@ -37,14 +38,17 @@ export const metadata: Metadata = {
     images: ["https://akagi.co/akagi-kanji.webp"],
   },
   alternates: {
-    canonical: "https://akagi.co",
+    // Each page is its own canonical, not the homepage.
+    canonical: "./",
   },
 };
 
 export default function RootLayout({ children }: PropsWithChildren) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <main>{children}</main>
+      </body>
     </html>
   );
 }

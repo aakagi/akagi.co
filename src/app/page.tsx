@@ -14,6 +14,7 @@ export default function HomePage() {
             height="420"
             className="rounded-full"
             preload
+            fetchPriority="high"
           />
         </div>
         <div className="w-full py-16">

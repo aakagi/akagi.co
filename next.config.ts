@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
   output: "export",
   // Static export has no image optimization server.
   images: { unoptimized: true },
+  // Put the (tiny) stylesheet in the HTML so it is not a render-blocking request.
+  experimental: { inlineCss: true },
   pageExtensions: ["ts", "tsx", "mdx"],
 };
 
